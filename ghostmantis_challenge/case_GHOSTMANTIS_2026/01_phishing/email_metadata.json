@@ -1,0 +1,15 @@
+{
+  "analysis_date": "2026-04-10",
+  "sender_ip": "185.130.5.253",
+  "sender_domain": "secure-update.internal",
+  "spf_result": "fail",
+  "dkim_result": "none",
+  "dmarc_result": "fail",
+  "attachments": [
+    "email_attachment.pdf"
+  ],
+  "links": [
+    "http://intranet-login.co/update",
+    "http://fake-helpdesk.ghostmantis.local/tickets/8472"
+  ]
+}

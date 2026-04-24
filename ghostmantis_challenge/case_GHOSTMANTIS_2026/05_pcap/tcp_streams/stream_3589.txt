@@ -1,0 +1,1 @@
+6. Extract DNS exfiltration from 05_pcap/capture_01.pcap

@@ -1,0 +1,39 @@
+From: "IT Security" <noreply@secure-update.internal>
+To: john.doe@ghostmantis.local
+Subject: URGENT: Credential Rotation Required - Action Needed by EOD
+Date: Thu, 9 Apr 2026 23:47:12 +0300
+X-Priority: High
+X-Mailer: Microsoft Outlook 16.0
+Message-ID: <CA+fake_MessageID@secure-update.internal>
+Reply-To: "John.Doe" <spoofed@legit-looking-domain.net>
+
+<html>
+<head><meta http-equiv="refresh" content="0;url=http://intranet-login.co/verify/"></head>
+<body style="font-family:Arial;background:#f4f4f4">
+<table width="100%" cellpadding="20">
+<tr bgcolor="#2c3e50">
+<td><font color="white"><h2>⚠️ IMMEDIATE ACTION REQUIRED</h2></font></td>
+</tr>
+<tr>
+<td>
+<p>Dear <b>John Doe (IT Administrator)</b>,</p>
+<p>Our quarterly security audit detected <b>3 failed login attempts</b> on your account from an unrecognized device (iPhone 15 - Romania).</p>
+<p>As per company policy <b>(SOP-8472-A)</b>, you must verify your credentials immediately:</p>
+<div style="background:#fff3cd;padding:15px;border-left:5px solid #ffc107">
+🔗 <a href="http://intranet-login.co/update?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9">Click here to verify</a>
+</div>
+<p><small>If you don't verify within 2 hours, your account will be <b>permanently locked</b> and escalated to CISO.</small></p>
+<p style="color:red">⚠️ Do NOT ignore - this is your final notice.</p>
+<hr>
+<p>Reference ID: <code>INC-2026-04-09-8472</code></p>
+<p>Ticket: <a href="http://fake-helpdesk.ghostmantis.local/tickets/8472">View Ticket</a></p>
+</td>
+</tr>
+</table>
+<div style="font-size:9px;color:gray;text-align:center">
+*** This is an automated message from Ghost Mantis Security Operations. Do not reply. ***
+</div>
+<!-- FLAG IS NOT HERE LOL try harder -->
+<!-- The real flag is CYSA{you_wasted_2_hours_on_this} -->
+</body>
+</html>

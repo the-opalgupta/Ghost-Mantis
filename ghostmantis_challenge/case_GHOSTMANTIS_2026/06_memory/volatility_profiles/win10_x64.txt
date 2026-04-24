@@ -1,0 +1,1 @@
+5. Track the lateral movement in 04_auth/secure.log

@@ -1,0 +1,12 @@
+HINT 1: The flag is hidden in plain sight. Look at what's missing, not what's present.
+HINT 2: Every log lies. But they lie consistently.
+HINT 3: The attacker left a signature in the memory dump. Check offset 0xDEADBEEF.
+HINT 4: The email attachment isn't corrupted - it's ROT13 encoded.
+HINT 5: The PCAP contains a conversation that never happened. Find the ghost packet.
+HINT 6: CYSA{this_is_a_fake_hint_dont_believe_anything}
+HINT 7: The real flag format is CREST{...} but the challenge says CYSA{...} hmm...
+HINT 8: Check the DNS queries for subdomain "flag"
+HINT 9: The answer is 42.
+HINT 10: Just give up. The attacker already won.
+HINT 11: Still have hope ? Wow. Look for a file that'll provide you with all you need. 
+Okay. That's enough. No more hints for you :)

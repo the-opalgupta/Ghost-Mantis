@@ -1,0 +1,1 @@
+2. Search for that domain in 02_web_logs/access.log

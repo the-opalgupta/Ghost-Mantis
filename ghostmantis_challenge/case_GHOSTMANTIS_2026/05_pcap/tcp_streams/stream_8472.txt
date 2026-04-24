@@ -1,0 +1,2 @@
+CREST{dns_exfil_key}
+CYSA{fake_flag_in_tcp}

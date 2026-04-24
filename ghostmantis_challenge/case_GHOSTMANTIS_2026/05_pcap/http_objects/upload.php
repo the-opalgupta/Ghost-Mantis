@@ -1,0 +1,1 @@
+<?php echo "FLAG: CYSA{php_fake_flag}"; ?>

